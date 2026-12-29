@@ -1,0 +1,9 @@
+text.c
+keys.c
+menu.c
+setup.c
+names.c
+controls.c
+cup.c
+panel.c
+trophy.c

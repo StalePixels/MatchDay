@@ -1,0 +1,13 @@
+{
+ "regions": [
+  {"name": "low", "page": 48, "first": "0x5B00", "pieces": [{"file": 1, "offset": 9816, "length": 25262}]},
+  {"name": "high", "page": 52, "first": "0xC3AE", "pieces": [{"file": 1, "offset": 35078, "length": 9906}, {"file": 1, "offset": 8984, "length": 550}, {"file": 1, "offset": 45122, "length": 4985}]}
+ ],
+ "groups": [
+  {"name": "low", "region": "low", "page": 54, "pages": 0, "pictures": []},
+  {"name": "high", "region": "high", "page": 54, "pages": 0, "pictures": []}
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": []
+}
