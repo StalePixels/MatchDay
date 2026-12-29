@@ -2,7 +2,17 @@
 
 A mod for the ZX Spectrum Next of the 1984 Spectrum game Match Day, by Jon Ritman and Chris Clarke for Ocean. It has a pitch in 256 colours that scrolls by single pixels, and 16 players and a ball as hardware sprites that move on every frame. The rules, the computer's players, the pace, the menus and the tune are those of the original. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
-<img src="docs/screenshots/tunnel.png" width="256" height="192" alt="The teams run out of the clubhouse, and the referee waits"> <img src="docs/screenshots/goal.png" width="256" height="192" alt="A keeper dives for the ball in front of his goal"> <img src="docs/screenshots/play.png" width="256" height="192" alt="Players around the ball in the middle of the pitch">
+<img src="docs/screenshots/goal.png" width="256" height="192" alt="A keeper dives for the ball in front of his goal"> <img src="docs/screenshots/play.png" width="256" height="192" alt="Players around the ball in the middle of the pitch"> <img src="docs/screenshots/tunnel.png" width="256" height="192" alt="The teams run out of the clubhouse, and the referee waits">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Match Day Enhancer](https://spun.nextbestnetwork.com/catalogue/oz1xrm). On a Next with SPUN:
+
+```
+.spun get oz1xrm
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/oz1xrm/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/match_day](https://www.stalepixels.com/dev/spooge/match_day/).
 
 ## Start it
 
